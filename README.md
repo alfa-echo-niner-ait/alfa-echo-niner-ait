@@ -1,6 +1,8 @@
 <div align="center">
 
-**Hi there 👋 I'm Emon. I code and love to try random stuff!**
+**Hi there 👋 I'm Emon.** 
+
+**I code and love to try random stuff!**
 
 </div>
 
